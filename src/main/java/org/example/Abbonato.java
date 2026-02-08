@@ -13,6 +13,22 @@ public class Abbonato {
         this.anno_nascita = anno_nascita;
     }
 
+    public int getId() {
+        return id;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public String getCognome() {
+        return cognome;
+    }
+
+    public int getAnno_nascita() {
+        return anno_nascita;
+    }
+
     @Override
     public String toString() {
         return "ID: " + id + " | Nome: " + nome + " | Cognome: " + cognome + " | Anno nascita: " + anno_nascita;
